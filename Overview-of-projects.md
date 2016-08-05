@@ -1,4 +1,4 @@
-Welcome to the **_resonance _** project space!
+Welcome to the **_resonance_** project space!
 
 ## Morse Decoder
 Currently working:
