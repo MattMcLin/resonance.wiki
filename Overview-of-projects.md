@@ -1,6 +1,6 @@
 Welcome to the **_resonance _** project space!
 
-h2. Morse Decoder
+## Morse Decoder
 Currently working:
 * decodes mouse clicks/button presses into morse code, and then to text
 * encodes text to morse code, plays via audio system
@@ -8,7 +8,7 @@ Currently working:
 Up next:
 * decode audio input from microphone
 
-h2. MuzikComposer
+## MuzikComposer
 Currently working:
 * generates random chord sequences that follow musical rules
 * generated sequences include rhythm
@@ -18,7 +18,7 @@ Up next:
 * generate and play MIDI output
 * improvise on provided chord sequences & rhythms
 
-h2. Checkers
+## Checkers
 Currently working:
 * traditional checkers game, can play against the computer
 
